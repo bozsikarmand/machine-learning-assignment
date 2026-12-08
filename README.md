@@ -34,7 +34,7 @@ Adatok/UCI/<1-3>/db/      UCI data files (original and modified)
 Adatok/UCI/<1-3>/         screenshots of the runs
 Adatok/Sajat/<1-2>/db/    own data sets (.mat)
 Adatok/Sajat/<1-2>/       before/after screenshots
-Gepi_Tanulas_levelezo_jegyzokonyv_*.docx / .pdf   the report (Hungarian, 38 pages)
+Gepi_Tanulas_levelezo_jegyzokonyv_SZE.docx / .pdf the report (Hungarian, 38 pages)
 ```
 
 ## How to use

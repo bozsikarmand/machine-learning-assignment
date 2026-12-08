@@ -34,7 +34,7 @@ Adatok/UCI/<1-3>/db/      UCI-adatfájlok (eredeti és módosított)
 Adatok/UCI/<1-3>/         a futások képernyőképei
 Adatok/Sajat/<1-2>/db/    saját adatbázisok (.mat)
 Adatok/Sajat/<1-2>/       előtte/utána képernyőképek
-Gepi_Tanulas_levelezo_jegyzokonyv_*.docx / .pdf   a jegyzőkönyv (magyar, 38 oldal)
+Gepi_Tanulas_levelezo_jegyzokonyv_SZE.docx / .pdf a jegyzőkönyv (magyar, 38 oldal)
 ```
 
 ## Használat
